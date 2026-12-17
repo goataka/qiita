@@ -10,7 +10,7 @@ Qiita記事をGitHubで管理するためのリポジトリです。
 
 全 22 件の記事があります。
 
-- [AIに開発チームを任せる試み：kynt-aiで見えたメリットとデメリット](./public/AIに開発チームを任せる試み_kynt-aiで見えたメリットとデメリット.md) (更新: 2026-12-17)
+- [AIに開発チームを任せる試み：メリットとデメリット](./public/AIに開発チームを任せる試み_メリットとデメリット.md) (更新: 2026-12-17)
 - [AWS CDKをLocalStackで検証する方法](./public/AWS_CDKをLocalStackで検証する方法.md) (更新: 2026-01-11)
 - [Spec KitとGitHub Copilot Coding Agentによる仕様駆動開発の比較](./public/SpeckitとGitHub_Copilot_Coding_Agentによる仕様駆動開発の比較.md) (更新: 2025-12-22)
 - [雑にエージェントにテスト設計をさせてみて考えたこと](./public/雑にエージェントにテスト設計をさせてみて考えたこと.md) (更新: 2025-12-15)
