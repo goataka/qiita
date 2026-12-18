@@ -6,10 +6,10 @@ tags:
   - アジャイル
   - プロダクトマネジメント
   - ClaudeCode
-private: false
+private: true
 updated_at: '2026-12-17T22:03:11+09:00'
 id: null
-organization_url_name: works-hi
+organization_url_name: null
 slide: false
 ignorePublish: false
 ---
