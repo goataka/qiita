@@ -7,11 +7,13 @@ tags:
   - プロダクトマネジメント
   - ClaudeCode
 private: true
-updated_at: '2026-12-18T10:54:52+09:00'
-id: null
+updated_at: '2026-12-18T11:15:24+09:00'
+id: bd385374905fe88d0ce2
 organization_url_name: null
 slide: false
 ignorePublish: false
+posting_campaign_uuid: null
+agreed_posting_campaign_term: false
 ---
 
 「あなたは開発チームのリーダーです」というやり取りで今回の試みは始めました。
