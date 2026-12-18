@@ -7,7 +7,7 @@ tags:
   - プロダクトマネジメント
   - ClaudeCode
 private: false
-updated_at: '2026-12-18T11:15:24+09:00'
+updated_at: '2026-12-18T11:47:30+09:00'
 id: bd385374905fe88d0ce2
 organization_url_name: works-hi
 slide: false
